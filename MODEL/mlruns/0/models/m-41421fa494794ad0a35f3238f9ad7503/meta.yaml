@@ -1,0 +1,10 @@
+artifact_location: file:///E:/%C4%90%E1%BA%A7u%20t%C6%B0/T%E1%BB%B1%20h%E1%BB%8Dc/IT/MSE%20PROJECT/K%E1%BB%B3%202A/MLE501.9%28Tr%C3%AD%20tu%E1%BB%87%20nh%C3%A2n%20t%E1%BA%A1o%201%20H%E1%BB%8Dc%20m%C3%A1y%29/MODEL/mlruns/0/models/m-41421fa494794ad0a35f3238f9ad7503/artifacts
+creation_timestamp: 1770189089975
+experiment_id: '0'
+last_updated_timestamp: 1770189093579
+model_id: m-41421fa494794ad0a35f3238f9ad7503
+model_type: null
+name: model
+source_run_id: 941b215e6f794e10bf26cfe1f02b2d07
+status: 2
+status_message: null
